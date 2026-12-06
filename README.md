@@ -36,7 +36,6 @@
 ## 💡 Зачем нужен этот справочник?
 
 С помощью материалов можно:
-
 - Разобраться с установкой FunPay Cardinal.
 - Научиться работать с дополнительными плагинами.
 - Найти возможные причины ошибок.
@@ -45,12 +44,12 @@
 
 Материалы будут постепенно дополняться и обновляться.
 
-## 🔗 Наши проекты
+## 🔗 Другие проекты
 
-- [Портфолио и услуги разработки](portfolio.md) — примеры публичных проектов и направления индивидуальной разработки.
-
-
-- [Каталог FunPay Cardinal Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins)
+- [Портфолио Python и Telegram-разработки](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio) — направления разработки и демонстрационные материалы.
+- [Каталог FunPay Cardinal Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins) — независимый каталог дополнений.
+- [Awesome Telegram Bots & Tools](https://github.com/Ruslanvvv2/awesome-telegram-bots) — каталог Telegram-ботов, библиотек и ресурсов для разработчиков.
+- [GitHub Profile](https://github.com/Ruslanvvv2) — остальные проекты.
 - [Telegram — плагины, новости и связь](https://t.me/pluginscardinals)
 - [Оригинальный проект FunPay Cardinal](https://github.com/sidor0912/FunPayCardinal)
 
@@ -81,17 +80,6 @@
 
 **Обсудить проект и стоимость:**
 
-👉 https://t.me/pluginscardinals
+👉 [@pluginscardinals](https://t.me/pluginscardinals)
 
 Перед началом работы обсуждаем задачу, функциональность, сроки и стоимость.
-
-
-## 📘 Руководство FunPay Cardinal
-
-Только начинаете работать с FunPay Cardinal или хотите разобраться в настройке?
-
-Посмотрите наше независимое руководство:
-
-👉 https://github.com/Ruslanvvv2/FunPayCardinal-Guide
-
-В нём собраны инструкции по установке, работе с плагинами, решению ошибок и автоматизации.
