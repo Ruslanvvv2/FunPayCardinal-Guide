@@ -47,6 +47,9 @@
 
 ## 🔗 Наши проекты
 
+- [Портфолио и услуги разработки](portfolio.md) — примеры публичных проектов и направления индивидуальной разработки.
+
+
 - [Каталог FunPay Cardinal Plugins](https://github.com/Ruslanvvv2/FunPayCardinal-Plugins)
 - [Telegram — плагины, новости и связь](https://t.me/pluginscardinals)
 - [Оригинальный проект FunPay Cardinal](https://github.com/sidor0912/FunPayCardinal)
